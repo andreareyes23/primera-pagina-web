@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,25 +9,59 @@
     <link rel="stylesheet" href="./css/styles.css">
     <title>Mi primer web - Contacto</title>
 </head>
+
 <body>
-   <!-- Encabezado de la página -->
+    <!-- Encabezado de la página -->
     <header>
         <nav>
             <a href="../index.html">Inicio</a>
             <a href="./elementos.html">Elementos</a>
-            <a href="./elementos.html">Contacto</a>
+            <a href="./contactos.html">Contacto</a>
         </nav>
     </header>
-    
+
     <!-- Cuerpo principal de la página -->
     <main>
-
+        <section>
+            <h1>Contacto</h1>
+            <form>
+                <div>
+                    <label for="nombreApellido">Nombre y apellido *</label>
+                    <input type="text" minlength="2" maxlength="50" placeholder="Ej: Juan Perez" required
+                        id="nombreApellido">
+                </div>
+                <div>
+                    <label for="email">Email *</label>
+                    <input type="email" placeholder="Ej: juanperez@gmail.com" required id="email">
+                </div>
+                <div>
+                    <label for="telefono">Telefono</label>
+                    <input type="tel" placeholder="Ej: 381xxxxxxx" id="telefono">
+                </div>
+                <div>
+                    <label for="consulta">Consulta *</label>
+                    <textarea id="consulta" rows="4" placeholder="Agrega tu consulta, de hasta 500 caracteres"
+                        maxlength="500" required></textarea>
+                </div>
+                <div>
+                    <label for="provincia">Provincia</label>
+                    <select id="provincia">
+                        <option value="">Selecciona un item</option>
+                        <option value="Tucumán">Tucumán</option>
+                        <option value="Salta">Salta</option>
+                        <option value="Jujuy">Jujuy</option>
+                    </select>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
     </main>
 
     <!-- Pie de página -->
     <footer>
-
+        <p>&copy; Todos los derechos reservados</p>
     </footer>
-    
+
 </body>
+
 </html>

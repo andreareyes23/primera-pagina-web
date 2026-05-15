@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,9 @@
     <link rel="stylesheet" href="./css/styles.css">
     <title>Mi primer web - Elementos</title>
 </head>
+
 <body>
-   <!-- Encabezado de la página -->
+    <!-- Encabezado de la página -->
     <header>
         <nav>
             <a href="../index.html">Inicio</a>
@@ -17,16 +19,155 @@
             <a href="./contactos.html">Contacto</a>
         </nav>
     </header>
-    
+
     <!-- Cuerpo principal de la página -->
     <main>
+        <section>
+            <h1>Elementos HTML</h1>
+            <!-- ejemplo de títulos -->
+            <article>
+                <h2>Todos los niveles de la etiqueta h</h2>
+                <p>
+                    Las etiquetas de encabezado en HTML, representadas por
+                    <b>&lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, y
+                        &lt;h6&gt; </b>, son fundamentales para organizar y estructurar el contenido de
+                    una página web en diferentes niveles de importancia. <br />Estas
+                    etiquetas son utilizadas para marcar los títulos y subtítulos de una
+                    página, lo que ayuda a los navegadores y motores de búsqueda a
+                    comprender la jerarquía y la relevancia del contenido. El número en
+                    la etiqueta indica el nivel de importancia del encabezado, siendo
+                    &lt;h1&gt; el más importante y &lt;h6&gt; el menos importante.
+                </p>
+                <p>
+                    El &lt;h1&gt; se reserva generalmente para el título principal de la
+                    página, mientras que los encabezados &lt;h2&gt; a &lt;h6&gt; se
+                    utilizan para subtítulos y se organizan jerárquicamente según su
+                    relevancia y relación con el contenido principal. Es importante
+                    utilizar los encabezados de manera semántica, es decir, asignar el
+                    nivel de encabezado adecuado basado en la estructura y la
+                    importancia del contenido. Esto no solo mejora la accesibilidad para
+                    los usuarios, sino que también ayuda a los motores de búsqueda a
+                    indexar y comprender mejor el contenido de la página.
+                </p>
+                <h2>Titulo h2</h2>
+                <h3>Titulo h3</h3>
+                <h4>Titulo h4</h4>
+                <h5>Titulo h5</h5>
+                <h6>Titulo h6</h6>
+            </article>
+            <!-- ejemplo de párrafos -->
+            <article>
+                <h2>Elementos</h2>
+                <h3>Ejemplo de parrafo</h3>
+                <p>
+                    En HTML, los párrafos son elementos fundamentales para estructurar y
+                    organizar el contenido textual de una página web. Se utilizan para
+                    agrupar y separar diferentes bloques de texto, lo que facilita la
+                    legibilidad y la comprensión del contenido. La etiqueta &lt;p> es la
+                    que se emplea para crear párrafos en HTML. Al encerrar un bloque de
+                    texto entre las etiquetas de apertura y cierre &lt;p&gt; y
+                    &lt;/p&gt;, se define un nuevo párrafo en el documento. Esto permite
+                    que los navegadores web apliquen automáticamente un espacio vertical
+                    entre párrafos, creando así una estructura visual clara y ordenada.
+                    <br />
+                    Por otro lado, la etiqueta &lt;span&gt; en HTML sirve para aplicar
+                    estilos o funcionalidades específicas a porciones de texto dentro de
+                    un párrafo u otro elemento de bloque. A diferencia de la etiqueta
+                    &lt;p&gt;, que define un bloque completo de texto, la etiqueta
+                    &lt;span&gt; se utiliza para marcar o envolver partes específicas
+                    del texto sin afectar la estructura general del documento. Por
+                    ejemplo, se puede utilizar la etiqueta &lt;span&gt; para aplicar
+                    estilos de texto, como cambiar el color, la fuente o el tamaño de
+                    una palabra o frase dentro de un párrafo. Además, la etiqueta
+                    &lt;span&gt; también se utiliza frecuentemente junto con scripts o
+                    estilos CSS para añadir interactividad o funcionalidades dinámicas a
+                    elementos de texto específicos. En resumen, mientras que los
+                    párrafos ( &lt;p&gt;) se utilizan para organizar bloques completos
+                    de texto, las etiquetas &lt;span&gt; ofrecen mayor flexibilidad al
+                    permitir la manipulación de partes individuales del contenido dentro
+                    de esos párrafos.
+                </p>
+            </article>
+            <!-- ejemplo de listas -->
+            <article>
+                <h2>Listas</h2>
+                <h3>Herramientas de Frontend</h3>
+                <ul>
+                    <li>
+                        Html
+                        <a href="#" target="_blank">(documentación de developer mozilla)</a>
+                    </li>
+                    <li>
+                        css
+                        <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">(documentación de
+                            developer mozilla)</a>
+                    </li>
+                    <li>
+                        bootstrap
+                        <a href="https://getbootstrap.com/" target="_blank">(documentación de Bootstrap)</a>
+                    </li>
+                    <li>
+                        react
+                        <a href="https://react.dev/" target="_blank">(documentación de react)</a>
+                    </li>
+                </ul>
 
+                <h3>Herramientas de Backend</h3>
+                <ol>
+                    <li>NodeJS</li>
+                    <li>Express</li>
+                    <li>Bases de datos</li>
+                </ol>
+            </article>
+            <!-- ejemplo de tablas -->
+            <article>
+                <h2>Ejemplo de tablas</h2>
+                <p>
+                    Las tablas en HTML son elementos que permiten organizar y mostrar
+                    datos en filas y columnas. Están compuestas por celdas que pueden
+                    contener diversos tipos de contenido, como texto, imágenes o incluso
+                    otras tablas. La estructura básica de una tabla HTML incluye los
+                    siguientes elementos:
+                </p>
+                <ul>
+                    <li><b>&lt;table&gt;:</b> Define la tabla en sí misma.</li>
+                    <li>
+                        <b>&lt;thead&gt;:</b> Contiene las filas que representan el
+                        encabezado de la tabla.
+                    </li>
+                    <li>
+                        <b>&lt;tbody&gt;: </b>Contiene las filas que representan el cuerpo
+                        principal de la tabla.
+                    </li>
+                    <li>
+                        <b> &lt;tfoot&gt;:</b> Opcionalmente, contiene las filas que
+                        representan el pie de la tabla.
+                    </li>
+                    <li><b>&lt;tr&gt;:</b> Representa una fila de la tabla.</li>
+                    <li>
+                        <b>&lt;th&gt;:</b> Define una celda de encabezado (header cell).
+                        Se utiliza para los encabezados de columna o fila.
+                    </li>
+                </ul>
+                <p>
+                    Cada fila (&lt;tr&gt;) puede contener celdas de encabezado
+                    (&lt;th&gt;) o celdas de datos (&lt;td&gt;), dependiendo de si se
+                    encuentra dentro del &lt;thead&gt;,&lt;tbody&gt; o &lt;tfoot&gt;.
+                    Las tablas en HTML se pueden estilizar y personalizar utilizando CSS
+                    para cambiar su apariencia y diseño, como el tamaño de las celdas,
+                    los bordes, los colores de fondo y más. Las tablas son útiles para
+                    presentar datos de manera estructurada y organizada en una página
+                    web.
+                </p>
+            </article>
+        </section>
     </main>
 
     <!-- Pie de página -->
     <footer>
-
+        <p>&copy; Todos los derechos reservados</p>
     </footer>
-    
+
 </body>
+
 </html>
