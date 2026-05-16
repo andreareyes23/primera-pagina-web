@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Andrea Reyes">
     <meta name="description" content="Práctica de Html y CSS">
-    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="../css/styles.css">
     <title>Mi primer web - Contacto</title>
 </head>
 
@@ -16,34 +16,33 @@
         <nav>
             <a href="../index.html">Inicio</a>
             <a href="./elementos.html">Elementos</a>
-            <a href="./contactos.html">Contacto</a>
+            <a href="./contactos.html" id="link-destacado">Contacto</a>
         </nav>
     </header>
 
     <!-- Cuerpo principal de la página -->
-    <main>
-        <section>
-            <h1>Contacto</h1>
-            <form>
-                <div>
-                    <label for="nombreApellido">Nombre y apellido *</label>
-                    <input type="text" minlength="2" maxlength="50" placeholder="Ej: Juan Perez" required
-                        id="nombreApellido">
+    <main class="estilo-principal">
+        <div class="contenedor-form">
+            <div class="titulo">Contacto</div>
+            <form action="#">
+                <div class="grupo-datos">
+                    <label for="nombre-apellido">Nombre y Apellido</label>
+                    <input type="text" placeholder="Ingrese nombre y apellido">
                 </div>
-                <div>
-                    <label for="email">Email *</label>
-                    <input type="email" placeholder="Ej: juanperez@gmail.com" required id="email">
+                <div class="grupo-datos">
+                    <label for="emal">Email</label>
+                    <input type="email" placeholder="Ingrese email">
                 </div>
-                <div>
-                    <label for="telefono">Telefono</label>
-                    <input type="tel" placeholder="Ej: 381xxxxxxx" id="telefono">
+                <div class="grupo-datos">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" placeholder="Ingrese Teléfono">
                 </div>
-                <div>
-                    <label for="consulta">Consulta *</label>
+                <div class="grupo-datos">
+                    <label class="caja-consulta" for="Consulta">Cometarios</label>
                     <textarea id="consulta" rows="4" placeholder="Agrega tu consulta, de hasta 500 caracteres"
                         maxlength="500" required></textarea>
                 </div>
-                <div>
+                <div class="grupo-datos">
                     <label for="provincia">Provincia</label>
                     <select id="provincia">
                         <option value="">Selecciona un item</option>
@@ -52,10 +51,11 @@
                         <option value="Jujuy">Jujuy</option>
                     </select>
                 </div>
-                <button type="submit">Enviar</button>
-            </form>
-        </section>
+                <div class="boton-estilo"><button type="submit">ENVIAR</button></div>
+        </div>
+        </form>
     </main>
+
 
     <!-- Pie de página -->
     <footer>
